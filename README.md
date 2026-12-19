@@ -15,11 +15,15 @@ not need VICOLib or VICOScope.
 * CSV results log, .mca spectrum files (PyMca-compatible), and a headless mode for unattended line use.
 * A built-in DPP3 simulator that speaks the same protocol, for testing without hardware.
 
+Source: https://github.com/pullissx/xrfdaq
+
 ## Install
 
 Python 3.10 or newer.
 
 ```
+git clone https://github.com/pullissx/xrfdaq.git
+cd xrfdaq
 pip install -r requirements.txt
 python -m xrfdaq            # GUI
 ```

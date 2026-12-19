@@ -9,6 +9,11 @@ description = "Direct-protocol acquisition and fast XRF analysis for KETEK DPP3 
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10", "PySide6>=6.5", "pyqtgraph>=0.13"]
 
+[project.urls]
+Homepage = "https://github.com/pullissx/xrfdaq"
+Repository = "https://github.com/pullissx/xrfdaq"
+Issues = "https://github.com/pullissx/xrfdaq/issues"
+
 [project.scripts]
 xrfdaq-headless = "xrfdaq.headless:main"
 
